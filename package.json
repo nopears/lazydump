@@ -1,0 +1,17 @@
+{
+  "name": "lazydump",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build:macos": "bun build ./index.ts --compile --outfile dist/lazydump-macos",
+    "build:windows": "bun build ./index.ts --compile --outfile dist/lazydump-windows.exe",
+    "build": "bun run build:macos && bun run build:windows"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.11"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
